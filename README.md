@@ -17,10 +17,12 @@ EduManage helps manage student-related information through a simple and user-fri
 
 ## 🛠️ Tech Stack
 
-- HTML
-- CSS
-- JavaScript
-- [Add your backend and database technologies here]
+- **Next.js** – React Framework
+- **React.js** – Frontend Library
+- **TypeScript** – Type-safe JavaScript
+- **CSS** – Styling and Responsive Design
+- **Node.js** – JavaScript Runtime Environment
+- **npm** – Package Management
 
 ## 📂 Project Structure
 
